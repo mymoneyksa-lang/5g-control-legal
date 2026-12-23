@@ -9,33 +9,49 @@
 <body>
 <section lang="ar" dir="rtl">
 <h1>سياسة الخصوصية — تحكم 5G</h1>
-<p class="date">تاريخ السريان: 2 ديسمبر 2026</p>
-<h2>ما يُحفظ على جهازك فقط</h2>
-<ul><li>عنوان المودم واسم المستخدم وكلمة المرور، مشفّرة في التخزين الآمن للجهاز.</li><li>قراءات الإشارة والخلايا والأبراج، وأسماء الأجهزة التي تختارها، وإعداداتك.</li><li>لا يوجد حساب في التطبيق، ولا نملك خوادم تُرسل إليها بياناتك، ولا يحتوي التطبيق على إعلانات أو أدوات تتبع أو تحليلات.</li></ul>
-<h2>ما يتصل به التطبيق</h2>
-<ul><li>المودم على شبكتك المنزلية: لقراءته، ولتغيير إعدادات التردد فقط عندما تطلب ذلك.</li><li>فحص الإنترنت وقياس السرعة: خوادم Google و Cloudflare، بطلبات تنزيل لا تحمل بيانات شخصية.</li><li>عند استخدامك للخريطة أو البحث عن الأبراج فقط: قد تُرسل معرّفات الخلايا أو عنوان تكتبه إلى OpenCellID و BeaconDB و OpenStreetMap (Nominatim) و ipapi.co لتقدير المواقع. تخضع هذه الخدمات لسياساتها.</li><li>متجر التطبيقات (متجر مايكروسوفت أو Google Play): يتحقق التطبيق من حالة اشتراكك. الدفع وبياناته يديرها المتجر ولا نطّلع عليها.</li></ul>
-<h2>الموقع</h2>
-<ul><li>يُستخدم موقع جهازك فقط لعرضك على خريطة الأبراج عند طلبك، ولا يُرسل إلينا ولا يُحفظ خارج جهازك.</li></ul>
+<p class="date">تاريخ السريان: 23 ديسمبر 2026</p>
+<h2>باختصار</h2>
+<ul><li>لا يوجد حساب في التطبيق، ولا نملك خوادم تصل إليها بياناتك، ولا إعلانات ولا أدوات تتبع. ما يقرؤه التطبيق يبقى على جهازك، ولا نستطيع رؤيته.</li><li>تصف هذه الصفحة الإصدار 0.2.2 على أندرويد و0.2.1 على ويندوز.</li></ul>
+<h2>ما يُحفظ على جهازك</h2>
+<ul><li>عناوين المودمات التي تحفظها وأسماء المستخدمين وكلمات المرور.</li><li>الأجهزة التي ظهرت على شبكتك: الاسم وعنوانا MAC و IP والشركة والموديل والنظام، واسم المستخدم إن أعلنه الجهاز، والمنافذ المفتوحة وصفحات الدخول، وأول ظهور وآخر ظهور، والأسماء والأنواع التي تختارها.</li><li>التنبيهات التي تفعّلها وسجلها، وما تحتاجه للمقارنة: عناوين الأجهزة المعروفة، وأرقام الأبراج التي اتصل بها جوالك، وعناوين شبكات الواي فاي المشبوهة.</li><li>أرقام خلايا 4G و5G وأبراجها التي رآها المودم أو الجوال، ووقت آخر ظهور، ونتائج قياس السرعة.</li><li>إعداداتك، وحالة اشتراكك كما ذكرها المتجر.</li><li>كل ما سبق محفوظ مشفّرًا في التخزين الآمن للجهاز. أما سجل الأخطاء، وتقرير الفحص الشامل على ويندوز، فملفات عادية غير مشفّرة على الجهاز. يخفي التطبيق كلمات المرور والرموز من سجل الأخطاء، ولا يُرسل السجل إلا إذا نسخته وأرسلته بنفسك.</li><li>إن كان النسخ الاحتياطي في أندرويد مفعّلًا، فقد يحفظ النظام نسخة من ملفات التطبيق في حساب Google الخاص بك. البيانات المذكورة أعلاه تبقى مشفّرة في هذه النسخة، ولا تصل إلينا.</li></ul>
+<h2>فحص الشبكة المحلية</h2>
+<ul><li>عند فحص الشبكة يسأل التطبيق الأجهزة المتصلة بشبكتك المحلية فقط عن اسمها ونوعها ونظامها، ويرى أي المنافذ الشائعة مفتوح، ويقرأ الصفحة الأولى للجهاز ليعرف هل تطلب تسجيل دخول.</li><li>لا يسجّل التطبيق الدخول إلى هذه الأجهزة، ولا يجرّب عليها أسماء مستخدمين أو كلمات مرور.</li><li>على ويندوز، بعد فتح صفحة الأجهزة، يستمع التطبيق إلى ما تعلنه الأجهزة عند انضمامها إلى الشبكة ليعرف أسماءها، ولا يرد عليها.</li><li>لا تُرسل قائمة الأجهزة إلينا ولا إلى أي جهة. قد يسأل جهازك خادم الأسماء (DNS) المضبوط عليه عن أسماء العناوين المحلية.</li></ul>
+<h2>التنبيهات والعمل في الخلفية</h2>
+<ul><li>التنبيهات متوقفة إلى أن تفعّلها. عند تفعيل أي تنبيه يستمر التطبيق في العمل بعد إغلاقه: بإشعار ثابت على أندرويد، وبأيقونة بجانب الساعة على ويندوز. وقد يعود التنبيه للعمل على أندرويد بعد إعادة تشغيل الجوال.</li><li>بحسب ما تفعّله، يفحص التطبيق اتصال أجهزتك والإنترنت كل دقيقة تقريبًا، ويبحث عن الأجهزة الجديدة كل 5 دقائق تقريبًا.</li><li>توقف المراقبة بإيقاف كل التنبيهات من صفحة التنبيهات.</li></ul>
+<h2>إذن الموقع والهاتف على أندرويد</h2>
+<ul><li>يعدّ أندرويد بيانات الأبراج وشبكات الواي فاي القريبة بيانات موقع، لأنها قد تدل على مكانك. لذلك يطلب التطبيق إذن الموقع وإذن الهاتف، بعد شاشة تشرح السبب. الإذن اختياري، وتعمل بقية التطبيق بدونه.</li><li>يستخدم التطبيق الإذن لعرض خلايا جوالك وأنت تستخدم التطبيق، ولتنبيهي «برج مشبوه» و«واي فاي يقلّد شبكتك».</li><li>إن فعّلت أحد هذين التنبيهين، يجمع التطبيق بيانات الأبراج أو شبكات الواي فاي القريبة حتى وهو مغلق أو غير مستخدم، مع إشعار ثابت، إلى أن توقف التنبيه.</li><li>لا يقرأ التطبيق إحداثيات GPS. ولا يرسل بيانات الأبراج والواي فاي إلينا ولا إلى أي جهة.</li><li>إذن الهاتف لقراءة حالة الشبكة فقط. لا يجري التطبيق مكالمات، ولا يقرأ رقمك أو سجل مكالماتك.</li></ul>
+<h2>ما يتصل به التطبيق خارج جهازك</h2>
+<ul><li>المودم على شبكتك: لقراءته بعد تسجيل دخولك، ولتغيير إعداداته عندما تطلب ذلك. تُرسل بيانات الدخول إلى المودم نفسه فقط.</li><li>خوادم Google و Cloudflare: لمعرفة هل يعمل الإنترنت، عند تغيير إعدادات المودم أو تفعيل تنبيه انقطاع الإنترنت.</li><li>خوادم Cloudflare: لقياس السرعة، عندما تبدأ قياسًا أو بحثًا عن أفضل خلية.</li><li>لا نضع في هذه الطلبات اسمك أو بيانات أجهزتك أو موقعك. ومثل أي اتصال بالإنترنت، يرى الخادم عنوان IP الخاص بك، وتطبّق الشركة سياستها.</li><li>متجر مايكروسوفت أو Google Play: لعرض الأسعار والشراء ومعرفة حالة اشتراكك.</li></ul>
+<h2>الاشتراك والدفع</h2>
+<ul><li>يدير المتجر الدفع والتجديد والإلغاء. لا نرى بيانات بطاقتك، ويعرف التطبيق فقط هل اشتراكك فعّال وتاريخ انتهائه إن ذكره المتجر.</li><li>قد ترسل مكتبة الدفع من Google داخل نسخة أندرويد بيانات تقنية إلى Google لتشغيل خدمة الدفع، وفق سياسة Google.</li></ul>
 <h2>حذف البيانات</h2>
-<ul><li>احذف المودم المحفوظ من صفحة المودم، والخلايا والمواقع من الإعدادات، أو أزل التطبيق لحذف كل شيء.</li></ul>
+<ul><li>المودم وكلمة مروره: زر الحذف في صفحة المودم.</li><li>الخلايا والأبراج المحفوظة: الإعدادات، ثم «حذف الخلايا والمواقع المحفوظة».</li><li>سجل التنبيهات: زر المسح في صفحة التنبيهات. وسجل الأخطاء: زر المسح في الإعدادات.</li><li>اسم جهاز اخترته: احذف الاسم من صفحة الجهاز.</li><li>سجل الأجهزة: يُحذف سجل الجهاز عند أول فحص للشبكة نفسها بعد 60 يومًا من آخر ظهور له.</li><li>بقية البيانات، ومنها عناوين الأجهزة المعروفة وأرقام الأبراج التي تستخدمها التنبيهات: تُحذف بإزالة التطبيق. على أندرويد يمكنك أيضًا مسح بيانات التطبيق من إعدادات الجوال.</li><li>على ويندوز امسح سجل الأخطاء قبل إزالة التطبيق، فقد يبقى ملفه وتقارير الفحص الشامل في مجلد الملفات المؤقتة.</li></ul>
 <h2>الأطفال</h2>
-<ul><li>التطبيق أداة تقنية غير موجهة للأطفال، ولا يجمع بيانات عنهم.</li></ul>
+<ul><li>التطبيق أداة تقنية غير موجهة للأطفال.</li></ul>
 <h2>التواصل</h2>
 <ul><li>بريد الدعم: memo6528@hotmail.com</li></ul>
 </section>
 <section lang="en" dir="ltr">
 <h1>Privacy Policy — Control 5G</h1>
-<p class="date">Effective date: December 2, 2026</p>
-<h2>Stored only on your device</h2>
-<ul><li>The modem address, user name and password, encrypted in the device's secure storage.</li><li>Signal, cell and tower readings, the device names you choose, and your settings.</li><li>The app has no account and no servers of ours that receive your data. It contains no ads, trackers or analytics.</li></ul>
-<h2>What the app connects to</h2>
-<ul><li>Your modem on your home network: to read it, and to change frequency settings only when you ask.</li><li>Connectivity check and speed test: Google and Cloudflare servers. These are download requests with no personal data.</li><li>Only when you use the map or tower lookup: cell identifiers, or an address you type, may be sent to OpenCellID, BeaconDB, OpenStreetMap (Nominatim) and ipapi.co to estimate locations. Their own policies apply.</li><li>App store (Microsoft Store or Google Play): the app checks your subscription status. The store handles payment and its details; we never see them.</li></ul>
-<h2>Location</h2>
-<ul><li>Your device location is used only to show you on the tower map when you ask. It is never sent to us or stored off your device.</li></ul>
+<p class="date">Effective date: December 23, 2026</p>
+<h2>In short</h2>
+<ul><li>The app has no account, no servers of ours that receive your data, no ads and no trackers. What the app reads stays on your device, and we cannot see it.</li><li>This page describes version 0.2.2 on Android and 0.2.1 on Windows.</li></ul>
+<h2>Stored on your device</h2>
+<ul><li>The addresses, user names and passwords of the modems you save.</li><li>Devices seen on your network: name, MAC and IP addresses, maker, model and system, the user name if the device announces it, open ports and sign-in pages, when each was first and last seen, and the names and types you choose.</li><li>The alerts you turn on and their history, and what they need for comparison: addresses of known devices, IDs of towers your phone has connected to, and addresses of suspicious Wi-Fi networks.</li><li>IDs of 4G and 5G cells and towers seen by the modem or the phone, when they were last seen, and speed test results.</li><li>Your settings, and your subscription status as reported by the store.</li><li>All of the above is stored encrypted in the device's secure storage. The error log, and the full self-test report on Windows, are ordinary unencrypted files on the device. The app hides passwords and tokens in the error log, and the log is sent only if you copy it and send it yourself.</li><li>If Android backup is turned on, the system may keep a copy of the app's files in your own Google account. The data listed above stays encrypted in that copy, and it does not reach us.</li></ul>
+<h2>Scanning your local network</h2>
+<ul><li>When you scan, the app asks only the devices on your local network for their name, type and system, checks which common ports are open, and reads a device's first web page to see whether it asks for a sign-in.</li><li>The app does not sign in to these devices and does not try user names or passwords on them.</li><li>On Windows, after you open the Devices page, the app listens to what devices announce when they join the network to learn their names. It never replies.</li><li>The device list is not sent to us or to anyone else. Your device may ask the DNS server it is set to use for the names of local addresses.</li></ul>
+<h2>Alerts and running in the background</h2>
+<ul><li>Alerts are off until you turn them on. When any alert is on, the app keeps running after you close it: with a permanent notification on Android, and an icon next to the clock on Windows. On Android, alerts may resume after the phone restarts.</li><li>Depending on what you turn on, the app checks your devices and the internet about every minute, and looks for new devices about every 5 minutes.</li><li>To stop monitoring, turn off all alerts on the Alerts page.</li></ul>
+<h2>Location and phone permissions on Android</h2>
+<ul><li>Android treats data about nearby towers and Wi-Fi networks as location data, because it can hint at where you are. That is why the app asks for the location and phone permissions, after a screen that explains the reason. They are optional, and the rest of the app works without them.</li><li>The app uses them to show your phone's cells while you are using the app, and for the "Suspicious tower" and "Wi-Fi imitating yours" alerts.</li><li>If you turn on either of these two alerts, the app collects data about nearby towers or Wi-Fi networks even when the app is closed or not in use, with a permanent notification, until you turn the alert off.</li><li>The app does not read GPS coordinates. It does not send tower or Wi-Fi data to us or to anyone else.</li><li>The phone permission is only for reading network status. The app does not make calls, and does not read your phone number or call history.</li></ul>
+<h2>What the app connects to outside your device</h2>
+<ul><li>The modem on your network: to read it after you sign in, and to change its settings when you ask. Your sign-in details are sent only to the modem itself.</li><li>Google and Cloudflare servers: to see whether the internet works, when modem settings are changed or the internet outage alert is on.</li><li>Cloudflare servers: to measure speed, when you start a speed test or a search for the best cell.</li><li>We do not put your name, device details or location in these requests. As with any internet connection, the server sees your IP address, and that company's policy applies.</li><li>Microsoft Store or Google Play: to show prices, make purchases and check your subscription status.</li></ul>
+<h2>Subscription and payment</h2>
+<ul><li>The store handles payment, renewal and cancellation. We never see your card details. The app only learns whether your subscription is active, and its end date if the store provides it.</li><li>Google's payment library inside the Android version may send technical data to Google to run the payment service, under Google's policy.</li></ul>
 <h2>Deleting data</h2>
-<ul><li>Remove a saved modem on the modem page and cells and places in Settings, or uninstall the app to delete everything.</li></ul>
+<ul><li>A modem and its password: the delete button on the modem page.</li><li>Saved cells and towers: Settings, then "Delete saved cells and locations".</li><li>Alert history: the clear button on the Alerts page. Error log: the clear button in Settings.</li><li>A device name you chose: remove the name on the device's page.</li><li>Device records: a device's record is deleted at the first scan of the same network after 60 days since it was last seen.</li><li>Everything else, including the known device addresses and tower IDs used by alerts, is deleted by uninstalling the app. On Android you can also clear the app's data in the phone's settings.</li><li>On Windows, clear the error log before you uninstall, because its file and the full self-test reports may stay in the temporary files folder.</li></ul>
 <h2>Children</h2>
-<ul><li>The app is a technical tool not directed at children and collects no data about them.</li></ul>
+<ul><li>The app is a technical tool not directed at children.</li></ul>
 <h2>Contact</h2>
 <ul><li>Support email: memo6528@hotmail.com</li></ul>
 </section>
